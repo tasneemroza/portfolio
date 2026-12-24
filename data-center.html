@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Data Center Design Project | Tasneem Roza</title>
+    <link rel="stylesheet" href="style.css">
+<style id="transition-fix">
+    html { background: #10121e; }
+    html.transition-loading body {
+        visibility: hidden;
+    }
+</style>
+<script>
+    document.documentElement.classList.add("transition-loading");
+
+    window.addEventListener("DOMContentLoaded", function () {
+        requestAnimationFrame(function () {
+            document.documentElement.classList.remove("transition-loading");
+        });
+    });
+
+    setTimeout(function () {
+        document.documentElement.classList.remove("transition-loading");
+    }, 1500);
+</script>
+</head>
+<body class="inner-page">
+
+<nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="journey.html">My Journey</a><a href="projects.html" class="active" aria-current="page">Projects</a><a href="skills.html">Skills</a><a href="certifications.html">Certifications</a><a href="contact.html">Contact</a></div></nav>
+
+<main class="page-content">
+<section class="case-study">
+
+<a href="projects.html" class="project-open">
+    &larr; Back to projects
+</a>
+
+<div class="case-header">
+    <div class="section-label">IT INFRASTRUCTURE</div>
+
+    <h1>Data Center Design Project</h1>
+
+    <p>
+        Designing a basic data center environment
+        considering infrastructure and networking
+        components.
+    </p>
+
+    <div class="gallery-tags">
+        <span>Networking</span>
+        <span>IT Infrastructure</span>
+        <span>Data Center Design</span>
+    </div>
+</div>
+
+<div class="case-block">
+    <h2>Project Overview</h2>
+
+    <p>
+        This project focused on designing a basic
+        data center environment and understanding
+        the infrastructure and networking components
+        involved in its design.
+    </p>
+</div>
+
+<div class="case-block">
+    <h2>Project Focus</h2>
+
+    <ul>
+        <li>Basic data center environment design.</li>
+        <li>IT infrastructure considerations.</li>
+        <li>Networking components.</li>
+        <li>Data center infrastructure planning.</li>
+    </ul>
+</div>
+
+<div class="case-block">
+    <h2>Learning Outcomes</h2>
+
+    <p>
+        Developing an understanding of data center
+        design and the relationship between networking
+        and IT infrastructure.
+    </p>
+</div>
+
+</section>
+</main>
+
+<footer>
+    Tasneem Roza | Personal Portfolio
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

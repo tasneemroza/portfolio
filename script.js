@@ -103,7 +103,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         const href = link.getAttribute("href");
 
-        if (!/^(index|about|journey|projects|skills|certifications|contact|floorsense|people-counter|greenhouse|messaging)\.html(?:#.*)?$/i.test(href)) return;
+        if (!/^(index|about|journey|projects|skills|certifications|contact|floorsense|people-counter|greenhouse|messaging|automation-testing|data-center)\.html(?:#.*)?$/i.test(href)) return;
 
         if (link.href === window.location.href) return;
 
@@ -192,5 +192,6 @@ document.addEventListener("DOMContentLoaded", function () {
     });
 
 });
+
 
 

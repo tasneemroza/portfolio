@@ -1,0 +1,103 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automation Testing Project | Tasneem Roza</title>
+    <link rel="stylesheet" href="style.css">
+<style id="transition-fix">
+    html { background: #10121e; }
+    html.transition-loading body {
+        visibility: hidden;
+    }
+</style>
+<script>
+    document.documentElement.classList.add("transition-loading");
+
+    window.addEventListener("DOMContentLoaded", function () {
+        requestAnimationFrame(function () {
+            document.documentElement.classList.remove("transition-loading");
+        });
+    });
+
+    setTimeout(function () {
+        document.documentElement.classList.remove("transition-loading");
+    }, 1500);
+</script>
+</head>
+<body class="inner-page">
+
+<nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="journey.html">My Journey</a><a href="projects.html" class="active" aria-current="page">Projects</a><a href="skills.html">Skills</a><a href="certifications.html">Certifications</a><a href="contact.html">Contact</a></div></nav>
+
+<main class="page-content">
+<section class="case-study">
+
+<a href="projects.html" class="project-open">
+    &larr; Back to projects
+</a>
+
+<div class="case-header">
+    <div class="section-label">SOFTWARE TESTING</div>
+
+    <h1>Automation Testing Project</h1>
+
+    <p>
+        Automated web application testing using
+        Robot Framework and SeleniumLibrary.
+    </p>
+
+    <div class="gallery-tags">
+        <span>Robot Framework</span>
+        <span>SeleniumLibrary</span>
+        <span>Test Automation</span>
+    </div>
+</div>
+
+<div class="case-block">
+    <h2>Project Overview</h2>
+
+    <p>
+        This project focused on automated software
+        testing for web applications, working with
+        test cases and identifying bugs.
+    </p>
+</div>
+
+<div class="case-block">
+    <h2>Project Activities</h2>
+
+    <ul>
+        <li>Automated web application testing.</li>
+        <li>Working with software test cases.</li>
+        <li>Identifying bugs and application issues.</li>
+        <li>Using Robot Framework and SeleniumLibrary.</li>
+    </ul>
+</div>
+
+<div class="case-block">
+    <h2>Learning Outcomes</h2>
+
+    <p>
+        Practical experience in software testing,
+        test automation and software quality assurance.
+    </p>
+</div>
+
+<div class="github-actions">
+    <a class="github-button"
+       href="https://github.com/tasneemroza/robot-testing-project"
+       target="_blank" rel="noopener noreferrer">
+        View GitHub Repository &rarr;
+    </a>
+</div>
+
+</section>
+</main>
+
+<footer>
+    Tasneem Roza | Personal Portfolio
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
