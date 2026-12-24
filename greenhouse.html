@@ -1,0 +1,342 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Greenhouse | Tasneem Roza</title>
+    <link rel="stylesheet" href="style.css">
+<style id="transition-fix">
+    html { background: #10121e; }
+    html.transition-loading body {
+        visibility: hidden;
+    }
+</style>
+<script>
+    document.documentElement.classList.add("transition-loading");
+
+    window.addEventListener("DOMContentLoaded", function () {
+        requestAnimationFrame(function () {
+            document.documentElement.classList.remove("transition-loading");
+        });
+    });
+
+    setTimeout(function () {
+        document.documentElement.classList.remove("transition-loading");
+    }, 1500);
+</script>
+</head>
+
+<body class="inner-page">
+
+    <nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="journey.html">My Journey</a><a href="projects.html" class="active" aria-current="page">Projects</a><a href="skills.html">Skills</a><a href="certifications.html">Certifications</a><a href="contact.html">Contact</a></div></nav>
+
+    <main class="page-content">
+        <section id="greenhouse" class="case-study">
+
+    <a href="projects.html" class="back-link">
+        &larr; Back to Projects
+    </a>
+
+    <header class="case-header">
+
+        <div class="section-label">
+            03 / FULL-STACK SOFTWARE DEVELOPMENT
+        </div>
+
+        <h1>Smart Greenhouse</h1>
+
+        <p class="case-subtitle">
+            Intelligent Greenhouse Monitoring,
+            Management and Automation Platform
+        </p>
+
+        <div class="gallery-tags">
+            <span>React</span>
+            <span>TypeScript</span>
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>PostgreSQL</span>
+            <span>Docker</span>
+        </div>
+
+    <div class="github-actions">
+    <a href="https://github.com/tasneemroza"
+       class="github-button"
+       target="_blank"
+       rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" width="18" height="18"
+             fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3
+            3.44 9.8 8.21 11.39.6.11.82-.26.82-.58
+            0-.29-.01-1.04-.02-2.04-3.34.73-4.04-1.61
+            -4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76
+            -1.09-.74.08-.73.08-.73 1.2.08 1.84 1.23
+            1.84 1.23 1.07 1.83 2.81 1.3 3.5.99.11
+            -.78.42-1.3.76-1.6-2.67-.3-5.47-1.33
+            -5.47-5.93 0-1.31.47-2.38 1.23-3.22
+            -.12-.3-.53-1.52.12-3.17 0 0 1.01-.32
+            3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55
+            3.3-1.23 3.3-1.23.65 1.65.24 2.87.12
+            3.17.76.84 1.23 1.91 1.23 3.22 0 4.61
+            -2.81 5.62-5.49 5.92.43.37.82 1.1.82
+            2.22 0 1.6-.01 2.89-.01 3.28 0 .32.22
+            .69.83.57A12 12 0 0 0 24 12C24 5.37
+            18.63 0 12 0Z"/>
+        </svg>
+        My GitHub
+    </a>
+</div>
+</header>
+
+    <div class="case-meta">
+
+        <div>
+            <small>PROJECT TYPE</small>
+            <strong>Academic Software Project</strong>
+        </div>
+
+        <div>
+            <small>COURSE</small>
+            <strong>Design Patterns</strong>
+        </div>
+
+        <div>
+            <small>DOMAIN</small>
+            <strong>Full-Stack Development</strong>
+        </div>
+
+    </div>
+
+    <article class="case-block">
+
+        <h2>01. Project overview</h2>
+
+        <p>
+            Smart Greenhouse is a full-stack software
+            platform designed to monitor and manage
+            greenhouse environments through sensor data,
+            device management and automated control.
+        </p>
+
+        <p>
+            The project applies software design patterns
+            to create a modular, maintainable and
+            extensible system.
+        </p>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>02. The problem</h2>
+
+        <p>
+            Managing greenhouse conditions manually can
+            be time-consuming and inefficient.
+            This platform brings environmental monitoring,
+            device configuration and automation together
+            in a centralized application.
+        </p>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>03. System architecture</h2>
+
+        <div class="architecture-flow">
+
+            <div class="architecture-node">
+                <small>01</small>
+                <strong>Sensor Adapters</strong>
+                <span>Environmental data</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>02</small>
+                <strong>FastAPI</strong>
+                <span>Backend and logic</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>03</small>
+                <strong>PostgreSQL</strong>
+                <span>Data persistence</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>04</small>
+                <strong>React Dashboard</strong>
+                <span>User interface</span>
+            </div>
+
+        </div>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>04. Key features</h2>
+
+        <div class="model-grid">
+
+            <div class="model-card">
+                <h3>Sensor Monitoring</h3>
+                <p>
+                    Simulated soil moisture and light
+                    measurements with configurable
+                    sampling intervals and reading history.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Device Management</h3>
+                <p>
+                    Configuration and management of
+                    sensors, water pumps and grow lights
+                    through device abstractions.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Automation</h3>
+                <p>
+                    Automation rules, threshold-based
+                    alerts and actuator state management.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Interactive Dashboard</h3>
+                <p>
+                    A multi-page interface for monitoring
+                    sensors, devices, locations, zones
+                    and system configuration.
+                </p>
+            </div>
+
+        </div>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>05. Software design patterns</h2>
+
+        <div class="model-grid">
+
+            <div class="model-card">
+                <h3>Factory Method</h3>
+                <p>
+                    Provides a structured approach
+                    to creating different devices.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Abstract Factory</h3>
+                <p>
+                    Creates related families of
+                    simulation and edge devices.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Adapter</h3>
+                <p>
+                    Supports different sensor data
+                    sources through common interfaces.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Observer</h3>
+                <p>
+                    Supports event-driven notifications,
+                    sensor events and threshold alerts.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Facade</h3>
+                <p>
+                    Simplifies access to multiple
+                    system components through
+                    a unified overview.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Strategy</h3>
+                <p>
+                    Supports flexible automation
+                    behavior through interchangeable
+                    strategies.
+                </p>
+            </div>
+
+        </div>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>06. Development experience</h2>
+
+        <p>
+            I worked on backend development, sensor
+            adapters, database integration, frontend
+            navigation, API integration, testing
+            and troubleshooting.
+        </p>
+
+        <p>
+            The project gave me practical experience
+            in applying software architecture and
+            design patterns to a full-stack application.
+        </p>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>07. Testing and deployment</h2>
+
+        <p>
+            The application uses Docker Compose to
+            manage the frontend, backend and database
+            services. Automated backend tests and
+            frontend build checks were used during
+            development.
+        </p>
+
+    </article>
+
+    <a href="projects.html" class="back-link">
+        &larr; Explore other projects
+    </a>
+
+</section>
+    </main>
+
+    <footer>
+        Tasneem Roza | Personal Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+

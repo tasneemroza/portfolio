@@ -1,0 +1,278 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart People Counter | Tasneem Roza</title>
+    <link rel="stylesheet" href="style.css">
+<style id="transition-fix">
+    html { background: #10121e; }
+    html.transition-loading body {
+        visibility: hidden;
+    }
+</style>
+<script>
+    document.documentElement.classList.add("transition-loading");
+
+    window.addEventListener("DOMContentLoaded", function () {
+        requestAnimationFrame(function () {
+            document.documentElement.classList.remove("transition-loading");
+        });
+    });
+
+    setTimeout(function () {
+        document.documentElement.classList.remove("transition-loading");
+    }, 1500);
+</script>
+</head>
+
+<body class="inner-page">
+
+    <nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="journey.html">My Journey</a><a href="projects.html" class="active" aria-current="page">Projects</a><a href="skills.html">Skills</a><a href="certifications.html">Certifications</a><a href="contact.html">Contact</a></div></nav>
+
+    <main class="page-content">
+        <section id="people-counter" class="case-study">
+
+    <a href="projects.html" class="back-link">
+        &larr; Back to Projects
+    </a>
+
+    <header class="case-header">
+
+        <div class="section-label">
+            02 / INTERNET OF THINGS
+        </div>
+
+        <h1>Smart People Counter</h1>
+
+        <p class="case-subtitle">
+            Occupancy-Based Smart Lighting
+            and People Counting System
+        </p>
+
+        <div class="gallery-tags">
+            <span>ESP32</span>
+            <span>C++</span>
+            <span>MQTT</span>
+            <span>Home Assistant</span>
+            <span>n8n</span>
+        </div>
+
+    <div class="github-actions">
+    <a href="https://github.com/tasneemroza"
+       class="github-button"
+       target="_blank"
+       rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" width="18" height="18"
+             fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3
+            3.44 9.8 8.21 11.39.6.11.82-.26.82-.58
+            0-.29-.01-1.04-.02-2.04-3.34.73-4.04-1.61
+            -4.04-1.61-.55-1.39-1.33-1.76-1.33-1.76
+            -1.09-.74.08-.73.08-.73 1.2.08 1.84 1.23
+            1.84 1.23 1.07 1.83 2.81 1.3 3.5.99.11
+            -.78.42-1.3.76-1.6-2.67-.3-5.47-1.33
+            -5.47-5.93 0-1.31.47-2.38 1.23-3.22
+            -.12-.3-.53-1.52.12-3.17 0 0 1.01-.32
+            3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55
+            3.3-1.23 3.3-1.23.65 1.65.24 2.87.12
+            3.17.76.84 1.23 1.91 1.23 3.22 0 4.61
+            -2.81 5.62-5.49 5.92.43.37.82 1.1.82
+            2.22 0 1.6-.01 2.89-.01 3.28 0 .32.22
+            .69.83.57A12 12 0 0 0 24 12C24 5.37
+            18.63 0 12 0Z"/>
+        </svg>
+        My GitHub
+    </a>
+</div>
+</header>
+
+    <div class="case-meta">
+
+        <div>
+            <small>PROJECT TYPE</small>
+            <strong>Group Project</strong>
+        </div>
+
+        <div>
+            <small>COURSE</small>
+            <strong>Applying IoT</strong>
+        </div>
+
+        <div>
+            <small>DOMAIN</small>
+            <strong>IoT and Automation</strong>
+        </div>
+
+    </div>
+
+    <article class="case-block">
+
+        <h2>01. Project overview</h2>
+
+        <p>
+            Our team developed an occupancy-based
+            smart lighting system that detects people
+            entering and leaving a room. The system
+            automatically controls lighting based on
+            the number of people inside.
+        </p>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>02. The problem</h2>
+
+        <p>
+            Lights are often left switched on in
+            empty rooms, resulting in unnecessary
+            energy consumption. Our project explores
+            how connected sensors and automation
+            can help address this problem.
+        </p>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>03. System architecture</h2>
+
+        <div class="architecture-flow">
+
+            <div class="architecture-node">
+                <small>01</small>
+                <strong>Ultrasonic Sensors</strong>
+                <span>Entry and exit detection</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>02</small>
+                <strong>ESP32</strong>
+                <span>Occupancy calculation</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>03</small>
+                <strong>MQTT</strong>
+                <span>Data communication</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>04</small>
+                <strong>Home Assistant</strong>
+                <span>Monitoring and control</span>
+            </div>
+
+        </div>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>04. Key features</h2>
+
+        <div class="model-grid">
+
+            <div class="model-card">
+                <h3>Directional Counting</h3>
+                <p>
+                    Two ultrasonic sensors detect the
+                    direction of movement to identify
+                    people entering or leaving.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Automatic Lighting</h3>
+                <p>
+                    Lighting is controlled automatically
+                    according to room occupancy.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Manual Control</h3>
+                <p>
+                    The system supports clap-based
+                    control and MQTT commands.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Connected Monitoring</h3>
+                <p>
+                    Occupancy information is communicated
+                    through MQTT, with Home Assistant
+                    integration and n8n automation.
+                </p>
+            </div>
+
+        </div>
+
+    </article>
+
+    <article class="case-block">
+
+    <h2>05. My contributions</h2>
+
+    <p>
+        I actively contributed to the development of
+        the project by helping with coding, reviewing
+        the code, and supporting my teammates throughout
+        the implementation process. I also prepared
+        project documentation and assisted with different
+        technical tasks whenever needed.
+    </p>
+
+    <p>
+        Through teamwork, I helped bring the different
+        components of the system together and developed
+        a better understanding of how IoT solutions
+        work in practice.
+    </p>
+
+</article>
+
+    <article class="case-block">
+
+        <h2>06. What I learned</h2>
+
+        <p>
+            This project helped me develop a better
+            understanding of IoT architecture, sensor
+            integration, MQTT communication, automation
+            and collaborative software development.
+        </p>
+
+    </article>
+
+    <a href="projects.html" class="back-link">
+        &larr; Explore other projects
+    </a>
+
+</section>
+    </main>
+
+    <footer>
+        Tasneem Roza | Personal Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+

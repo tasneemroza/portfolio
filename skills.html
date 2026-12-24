@@ -1,0 +1,128 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Skills | Tasneem Roza</title>
+    <link rel="stylesheet" href="style.css">
+<style id="transition-fix">
+    html { background: #10121e; }
+    html.transition-loading body {
+        visibility: hidden;
+    }
+</style>
+<script>
+    document.documentElement.classList.add("transition-loading");
+
+    window.addEventListener("DOMContentLoaded", function () {
+        requestAnimationFrame(function () {
+            document.documentElement.classList.remove("transition-loading");
+        });
+    });
+
+    setTimeout(function () {
+        document.documentElement.classList.remove("transition-loading");
+    }, 1500);
+</script>
+</head>
+
+<body class="inner-page">
+
+    <nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="journey.html">My Journey</a><a href="projects.html">Projects</a><a href="skills.html" class="active" aria-current="page">Skills</a><a href="certifications.html">Certifications</a><a href="contact.html">Contact</a></div></nav>
+
+    <main class="page-content">
+        <section id="skills" class="skills-section">
+
+    <div class="section-label">04 / MY TOOLKIT</div>
+
+    <h1>Skills &amp; Technologies</h1>
+
+    <p class="skills-intro">
+        The tools and technologies I use to turn
+        ideas into practical solutions.
+    </p>
+
+    <div class="skills-grid">
+
+        <article class="skill-card">
+            <span class="skill-symbol">&lt;/&gt;</span>
+            <h3>Programming</h3>
+            <div class="skill-tags">
+                <span>Python</span>
+                <span>JavaScript</span>
+                <span>TypeScript</span>
+                <span>C++</span>
+            </div>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-symbol">&#9678;</span>
+            <h3>Web Development</h3>
+            <div class="skill-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>React</span>
+                <span>FastAPI</span>
+            </div>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-symbol">&#9729;</span>
+            <h3>Cloud &amp; Infrastructure</h3>
+            <div class="skill-tags">
+                <span>Docker</span>
+                <span>Linux</span>
+                <span>OpenStack</span>
+                <span>Proxmox</span>
+            </div>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-symbol">&#10023;</span>
+            <h3>Data &amp; AI</h3>
+            <div class="skill-tags">
+                <span>Pandas</span>
+                <span>Scikit-learn</span>
+                <span>SQL</span>
+                <span>Streamlit</span>
+            </div>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-symbol">&#9881;</span>
+            <h3>IoT &amp; Networking</h3>
+            <div class="skill-tags">
+                <span>ESP32</span>
+                <span>MQTT</span>
+                <span>TCP/IP</span>
+                <span>Home Assistant</span>
+            </div>
+        </article>
+
+        <article class="skill-card">
+            <span class="skill-symbol">&#9826;</span>
+            <h3>Professional Skills</h3>
+            <div class="skill-tags">
+                <span>Teamwork</span>
+                <span>Documentation</span>
+                <span>Problem-solving</span>
+                <span>Communication</span>
+            </div>
+        </article>
+
+    </div>
+
+</section>
+    </main>
+
+    <footer>
+        Tasneem Roza | Personal Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
