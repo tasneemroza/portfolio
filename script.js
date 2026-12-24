@@ -313,3 +313,134 @@ document.addEventListener("DOMContentLoaded", function () {
 
 });
 
+
+// ===== COZY INTERACTIONS V3 =====
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const bubble = document.querySelector(
+        ".home-polish .astro-bubble"
+    );
+
+    if (!bubble) return;
+
+    const hour = new Date().getHours();
+
+    let greeting;
+
+    if (hour >= 5 && hour < 12) {
+        greeting = "Good morning!";
+    } else if (hour >= 12 && hour < 18) {
+        greeting = "Good afternoon!";
+    } else if (hour >= 18 && hour < 23) {
+        greeting = "Good evening!";
+    } else {
+        greeting = "Still coding? Welcome!";
+    }
+
+    bubble.textContent = greeting;
+
+});
+
+
+
+
+
+
+// ===== ROTATING ASTRO MESSAGES =====
+
+window.addEventListener("load", function () {
+
+    const astro = document.querySelector(".cosmic-developer");
+    const bubble = document.querySelector(".astro-bubble");
+
+    if (!astro || !bubble) return;
+
+    let timer;
+    let welcomeTimer;
+    let index = 0;
+
+    function greeting() {
+        const hour = new Date().getHours();
+
+        if (hour >= 5 && hour < 12)
+            return "Good morning!";
+
+        if (hour >= 12 && hour < 18)
+            return "Good afternoon!";
+
+        if (hour >= 18 && hour < 23)
+            return "Good evening!";
+
+        return "Still coding? Welcome!";
+    }
+
+    const messages = [
+        greeting(),
+        "Welcome to my little universe!",
+        "Always learning, always growing.",
+        "Curiosity is my superpower!",
+        "Let's build something meaningful.",
+        "One line of code at a time.",
+        "Have you explored my projects?",
+        "Dream big, start small.",
+        "Thanks for stopping by!"
+    ];
+
+    function showMessage() {
+        bubble.textContent = messages[index];
+        bubble.classList.add("greeting-visible");
+    }
+
+    function startMessages() {
+        clearInterval(timer);
+        clearTimeout(welcomeTimer);
+
+        index = 0;
+        messages[0] = greeting();
+
+        showMessage();
+
+        timer = setInterval(function () {
+            index = (index + 1) % messages.length;
+            showMessage();
+        }, 3000);
+    }
+
+    function stopMessages() {
+        clearInterval(timer);
+        clearTimeout(welcomeTimer);
+        bubble.classList.remove("greeting-visible");
+    }
+
+    // Welcome visitors automatically
+
+    welcomeTimer = setTimeout(function () {
+        index = 0;
+        showMessage();
+
+        welcomeTimer = setTimeout(
+            stopMessages, 4000
+        );
+    }, 1200);
+
+    // Rotate messages during interaction
+
+    astro.addEventListener("mouseenter", startMessages);
+    astro.addEventListener("mouseleave", stopMessages);
+
+    astro.addEventListener("focus", startMessages);
+    astro.addEventListener("blur", stopMessages);
+
+    astro.addEventListener("touchstart", startMessages, {
+        passive: true
+    });
+
+    document.addEventListener("pointerdown", function (event) {
+        if (!astro.contains(event.target)) {
+            stopMessages();
+        }
+    });
+
+});
+

@@ -2863,3 +2863,358 @@ body.page-leaving main {
     }
 }
 
+
+/* ===== SUBTLE HOME POLISH ===== */
+
+@keyframes homeSoftEntrance {
+    from {
+        opacity: 0;
+        translate: 0 12px;
+    }
+    to {
+        opacity: 1;
+        translate: 0 0;
+    }
+}
+
+@keyframes homeGradientFlow {
+    0%, 100% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+}
+
+@keyframes homeScrollHint {
+    0%, 100% { translate: 0 0; }
+    50% { translate: 0 5px; }
+}
+
+/* Homepage text entrance */
+
+.home-polish main h1 {
+    animation: homeSoftEntrance 0.9s ease both;
+}
+
+.home-polish main p {
+    animation: homeSoftEntrance 0.9s 0.15s ease both;
+}
+
+/* Navigation underline */
+
+.nav-links a {
+    position: relative;
+}
+
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 15%;
+    bottom: 0;
+    width: 70%;
+    height: 1px;
+    background: linear-gradient(
+        90deg, transparent, #c5a080, transparent
+    );
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.nav-links a:hover::after,
+.nav-links a.active::after {
+    transform: scaleX(1);
+}
+
+/* Homepage heading gradient */
+
+.home-polish main h1 {
+    background: linear-gradient(
+        110deg,
+        #e8e2dc,
+        #a2b8e8,
+        #c5a080,
+        #e8e2dc
+    );
+    background-size: 300% 300%;
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation:
+        homeSoftEntrance 0.9s ease both,
+        homeGradientFlow 12s ease infinite;
+}
+
+/* Subtle scroll indicator */
+
+.home-scroll-hint {
+    display: block;
+    width: fit-content;
+    margin: 24px auto;
+    color: #a2b8e8;
+    font-size: 11px;
+    letter-spacing: 2px;
+    text-align: center;
+    text-decoration: none;
+}
+
+.home-scroll-hint span {
+    display: block;
+    font-size: 20px;
+    margin-top: 6px;
+    animation: homeScrollHint 2.5s ease infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .home-polish main h1,
+    .home-polish main p,
+    .home-scroll-hint span {
+        animation: none !important;
+    }
+
+    .nav-links a::after {
+        transition: none;
+    }
+}
+
+
+/* ===== SUBTLE HOLOGRAPHIC LAYER ===== */
+
+body.home-polish {
+    isolation: isolate;
+}
+
+body.home-polish::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+
+    background: linear-gradient(
+        125deg,
+        transparent 15%,
+        rgba(110, 85, 145, 0.045) 35%,
+        rgba(80, 120, 155, 0.055) 50%,
+        rgba(65, 120, 115, 0.035) 65%,
+        transparent 85%
+    );
+
+    background-size: 250% 250%;
+    animation: subtleHolographicFlow 28s ease-in-out infinite;
+}
+
+@keyframes subtleHolographicFlow {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body.home-polish::after {
+        animation: none;
+    }
+}
+
+
+/* ===== COZY HOME DETAILS ===== */
+
+/* 01. Soft breathing moonlight */
+
+.cozy-moonlight {
+    animation: cozyMoonlight 7s ease-in-out infinite;
+}
+
+@keyframes cozyMoonlight {
+    0%, 100% {
+        filter: drop-shadow(
+            0 0 5px rgba(197,160,128,0.12)
+        );
+    }
+
+    50% {
+        filter: drop-shadow(
+            0 0 13px rgba(197,160,128,0.25)
+        );
+    }
+}
+
+/* 02. Developer coding signature */
+
+.cozy-code-signature {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    margin-top: 26px;
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 0.6px;
+    color: #a2b8e8;
+    opacity: 0.65;
+}
+
+.cozy-code-bracket {
+    color: #c5a080;
+}
+
+.cozy-code-cursor {
+    display: inline-block;
+    width: 1px;
+    height: 13px;
+    background: #c5a080;
+    animation: cozyCursor 1.8s step-end infinite;
+}
+
+@keyframes cozyCursor {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+}
+
+/* 03. Soft light beneath your name */
+
+.home-polish .hero h1::after {
+    content: "";
+    display: block;
+    width: 110px;
+    height: 1px;
+    margin: 12px auto 0;
+
+    background: linear-gradient(
+        90deg,
+        transparent,
+        #c5a080,
+        #a2b8e8,
+        transparent
+    );
+
+    animation: cozyUnderline 6s ease-in-out infinite;
+}
+
+@keyframes cozyUnderline {
+    0%, 100% {
+        transform: scaleX(0.65);
+        opacity: 0.35;
+    }
+
+    50% {
+        transform: scaleX(1);
+        opacity: 0.8;
+    }
+}
+
+/* Mobile adjustments */
+
+@media (max-width: 768px) {
+    .cozy-code-signature {
+        font-size: 11px;
+        margin-top: 20px;
+    }
+
+    .home-polish .hero h1::after {
+        width: 85px;
+    }
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+    .cozy-moonlight,
+    .cozy-code-cursor,
+    .home-polish .hero h1::after {
+        animation: none !important;
+    }
+}
+
+
+/* ===== COZY INTERACTIONS V3 ===== */
+
+/* Animated laptop code */
+
+.cozy-laptop-code path {
+    stroke-dasharray: 40;
+    stroke-dashoffset: 0;
+    animation: cozyLaptopTyping 5s ease infinite;
+}
+
+.cozy-laptop-code path:nth-child(2) {
+    animation-delay: 0.4s;
+}
+
+.cozy-laptop-code path:nth-child(3) {
+    animation-delay: 0.8s;
+}
+
+.cozy-laptop-code path:nth-child(4) {
+    animation-delay: 1.2s;
+}
+
+@keyframes cozyLaptopTyping {
+    0% {
+        stroke-dashoffset: 40;
+        opacity: 0.3;
+    }
+
+    35%, 85% {
+        stroke-dashoffset: 0;
+        opacity: 0.85;
+    }
+
+    100% {
+        stroke-dashoffset: 0;
+        opacity: 0.3;
+    }
+}
+
+/* Interactive button arrows */
+
+.home-polish .hero .cozy-arrow {
+    display: inline-block;
+    margin-left: 5px;
+    transition: transform 0.3s ease;
+}
+
+.home-polish .hero .btn:hover .cozy-arrow,
+.home-polish .hero .btn:focus-visible .cozy-arrow {
+    transform: translateX(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cozy-laptop-code path {
+        animation: none !important;
+    }
+
+    .cozy-arrow {
+        transition: none !important;
+    }
+}
+
+
+/* ===== AUTOMATIC GREETING FIX ===== */
+
+.cosmic-developer .astro-bubble.greeting-visible {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+    transition: opacity 0.6s ease,
+                visibility 0.6s ease;
+}
+
+
+/* ===== ROTATING ASTRO BUBBLE ===== */
+
+.cosmic-developer .astro-bubble {
+    width: max-content;
+    max-width: 190px;
+    white-space: normal;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.cosmic-developer .astro-bubble.greeting-visible {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+}
+
