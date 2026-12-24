@@ -195,3 +195,121 @@ document.addEventListener("DOMContentLoaded", function () {
 
 
 
+
+// ===== COSMIC MOTION V2 =====
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    if (window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches) return;
+
+    // Staggered scroll animations
+
+    const cards = document.querySelectorAll(
+        ".gallery-card, .skill-card, .cert-card, " +
+        ".experience-card, .contact-card, " +
+        ".coursework-card, .case-block"
+    );
+
+    if ("IntersectionObserver" in window) {
+
+        const observer = new IntersectionObserver(
+            function (entries) {
+
+                let delay = 0;
+
+                entries.forEach(function (entry) {
+
+                    if (!entry.isIntersecting) return;
+
+                    entry.target.style.setProperty(
+                        "--cosmic-delay",
+                        delay + "ms"
+                    );
+
+                    entry.target.classList.add(
+                        "cosmic-visible"
+                    );
+
+                    delay += 80;
+
+                    observer.unobserve(entry.target);
+                });
+            },
+            { threshold: 0.08 }
+        );
+
+        cards.forEach(function (card) {
+            observer.observe(card);
+        });
+    }
+
+    // Reading progress
+
+    const progress = document.createElement("div");
+
+    progress.className = "cosmic-progress";
+    progress.setAttribute("aria-hidden", "true");
+
+    document.body.appendChild(progress);
+
+    function updateProgress() {
+
+        const total =
+            document.documentElement.scrollHeight -
+            window.innerHeight;
+
+        const ratio = total > 0
+            ? Math.min(1, Math.max(0, window.scrollY / total))
+            : 0;
+
+        progress.style.transform =
+            "scaleX(" + ratio + ")";
+    }
+
+    window.addEventListener(
+        "scroll", updateProgress, { passive: true }
+    );
+
+    window.addEventListener("resize", updateProgress);
+
+    updateProgress();
+
+    // Desktop-only cursor glow
+
+    if (window.matchMedia(
+        "(hover: hover) and (pointer: fine)"
+    ).matches) {
+
+        const glow = document.createElement("div");
+
+        glow.className = "cosmic-cursor";
+        glow.setAttribute("aria-hidden", "true");
+
+        document.body.appendChild(glow);
+
+        document.addEventListener(
+            "pointermove",
+            function (event) {
+
+                glow.style.opacity = "1";
+
+                glow.style.transform =
+                    "translate3d(" +
+                    (event.clientX - 140) + "px," +
+                    (event.clientY - 140) + "px,0)";
+            },
+            { passive: true }
+        );
+
+        document.documentElement.addEventListener(
+            "pointerleave",
+            function () {
+                glow.style.opacity = "0";
+            }
+        );
+    }
+
+});
+
