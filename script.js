@@ -444,3 +444,33 @@ window.addEventListener("load", function () {
 
 });
 
+
+/* Cosmic rocket back-to-top interaction */
+
+document.querySelectorAll(".cosmic-launch").forEach(button => {
+
+    button.addEventListener("click", event => {
+
+        event.preventDefault();
+
+        if (button.classList.contains("launching")) return;
+
+        const reduced = window.matchMedia(
+            "(prefers-reduced-motion: reduce)"
+        ).matches;
+
+        button.classList.add("launching");
+
+        window.scrollTo({
+            top: 0,
+            behavior: reduced ? "instant" : "smooth"
+        });
+
+        setTimeout(() => {
+            button.classList.remove("launching");
+        }, 1000);
+
+    });
+
+});
+
