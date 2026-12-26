@@ -3218,3 +3218,442 @@ body.home-polish::after {
     transform: translateY(0) !important;
 }
 
+
+/* Enhanced project gallery */
+
+.gallery-grid {
+    align-items: stretch;
+}
+
+.gallery-card {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(165, 181, 220, 0.5);
+}
+
+.project-art {
+    height: 210px;
+    flex-shrink: 0;
+    overflow: hidden;
+}
+
+.project-art img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+    transition: transform 0.5s ease;
+}
+
+.gallery-card:hover .project-art img {
+    transform: scale(1.035);
+}
+
+.gallery-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.project-open {
+    margin-top: auto;
+    padding-top: 20px;
+}
+
+@media (max-width: 600px) {
+    .project-art {
+        height: 180px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .gallery-card,
+    .project-art img {
+        transition: none;
+    }
+
+    .gallery-card:hover,
+    .gallery-card:hover .project-art img {
+        transform: none;
+    }
+}
+
+
+/* Moonlight Home atmospheric cover */
+
+.art-moonlight {
+    background:
+        radial-gradient(
+            ellipse at 72% 25%,
+            rgba(218, 191, 145, 0.12),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 50% 45%,
+            rgba(135, 120, 185, 0.26),
+            transparent 75%
+        ),
+        linear-gradient(135deg, #24263b, #1a2030);
+}
+
+.art-moonlight svg {
+    filter: drop-shadow(0 0 8px rgba(175, 182, 232, 0.15));
+}
+
+
+/* Subtle technical background */
+
+.technical-background {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 60vw;
+    height: 75vh;
+    pointer-events: none;
+    z-index: 0;
+    opacity: 0.16;
+
+    background-image:
+        radial-gradient(circle, #a2b8e8 1.4px, transparent 1.5px),
+        linear-gradient(90deg, #a2b8e826 1px, transparent 1px),
+        linear-gradient(0deg, #a2b8e826 1px, transparent 1px);
+
+    background-size: 64px 64px;
+    mask-image: radial-gradient(
+        ellipse at 70% 30%, black, transparent 75%
+    );
+
+    animation: network-drift 60s linear infinite;
+}
+
+@keyframes network-drift {
+    from { background-position: 0 0; }
+    to { background-position: 64px 64px; }
+}
+
+@media (max-width: 768px) {
+    .technical-background {
+        width: 100vw;
+        opacity: 0.08;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .technical-background {
+        animation: none;
+    }
+}
+
+
+/* Signature brand logo */
+
+.logo .brand-logo {
+    display: block;
+    width: 58px;
+    height: 48px;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+.logo:hover .brand-logo {
+    transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+    .logo .brand-logo {
+        width: 48px;
+        height: 42px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .logo .brand-logo {
+        transition: none;
+    }
+
+    .logo:hover .brand-logo {
+        transform: none;
+    }
+}
+
+
+/* Technology skill icons */
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skill-tags span {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 9px 12px;
+    transition: background 0.25s ease;
+}
+
+.tech-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    flex-shrink: 0;
+    filter: saturate(0.8);
+}
+
+.skill-tags span:hover {
+    background: rgba(162, 184, 232, 0.14);
+}
+
+
+/* Consistent monochrome technology icons */
+
+.tech-icon {
+    width: 20px;
+    height: 20px;
+    filter: none;
+    opacity: 0.9;
+}
+
+
+/* Refined About page */
+
+.about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.4fr);
+    gap: 40px;
+    align-items: start;
+}
+
+.about-photo {
+    order: -1;
+}
+
+.refined-facts {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-top: 40px;
+    padding-top: 25px;
+    border-top: 1px solid rgba(162,181,232,0.12);
+}
+
+.refined-facts .fact-card {
+    padding: 22px;
+    background: rgba(37,47,66,0.55);
+    border-radius: 12px;
+}
+
+.refined-facts .about-icon {
+    width: 24px;
+    height: 24px;
+    margin-bottom: 12px;
+    color: #a2b8e8;
+}
+
+.refined-facts h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.personal-interests {
+    margin-top: 32px;
+    padding: 28px 0;
+    border-top: 1px solid rgba(162,181,232,0.12);
+}
+
+.personal-interests h3 {
+    font-size: 19px;
+    margin: 0 0 18px;
+}
+
+.interest-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.interest-tags span {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    border: 1px solid rgba(162,181,232,0.2);
+    border-radius: 9px;
+    padding: 10px 14px;
+    font-size: 14px;
+}
+
+.interest-tags svg {
+    width: 18px;
+    height: 18px;
+    fill: none;
+    stroke: #d6b995;
+    stroke-width: 1.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+}
+
+.about-languages {
+    color: #aab4ca;
+}
+
+@media (max-width: 768px) {
+    .about-layout {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 520px) {
+    .refined-facts {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+/* Fix oversized About and Experience icons */
+
+#about .fact-card svg,
+#experience .experience-card svg,
+#about .personal-interests svg {
+    display: inline-block !important;
+    width: 22px !important;
+    height: 22px !important;
+    min-width: 22px !important;
+    max-width: 22px !important;
+    max-height: 22px !important;
+    flex: 0 0 22px !important;
+    color: #a2b8e8;
+}
+
+#experience .experience-type {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 14px;
+}
+
+#experience .experience-card {
+    padding: 24px;
+}
+
+
+/* Certification and contact visual refinement */
+
+#certifications .cert-brand,
+#contact .contact-icon {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    width: 52px !important;
+    height: 52px !important;
+    background: rgba(162,184,232,0.08);
+    border: 1px solid rgba(162,184,232,0.18);
+    border-radius: 12px;
+    color: #a2b8e8 !important;
+}
+
+#certifications .cert-brand svg,
+#contact .contact-icon svg {
+    width: 27px !important;
+    height: 27px !important;
+    max-width: 27px !important;
+    max-height: 27px !important;
+    transition: transform 0.3s ease;
+}
+
+.cert-card,
+.contact-card {
+    transition: transform 0.3s ease,
+                border-color 0.3s ease;
+}
+
+.cert-card:hover,
+.contact-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(162,184,232,0.4);
+}
+
+.cert-card:hover .cert-brand svg,
+.contact-card:hover .contact-icon svg {
+    transform: scale(1.08);
+}
+
+.contact-arrow {
+    display: inline-block;
+    transition: transform 0.3s ease;
+}
+
+.contact-card:hover .contact-arrow {
+    transform: translateX(4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cert-card,
+    .contact-card,
+    .cert-brand svg,
+    .contact-icon svg,
+    .contact-arrow {
+        transition: none !important;
+        transform: none !important;
+    }
+}
+
+
+#certifications .cert-logo {
+    display: block;
+    width: 32px !important;
+    height: 32px !important;
+    max-width: 32px !important;
+    object-fit: contain;
+    transition: transform 0.3s ease;
+}
+
+#certifications .cert-card:hover .cert-logo {
+    transform: scale(1.08);
+}
+
+
+/* Moonlight Home action buttons */
+
+a[href^="https://moonlight-home.netlify.app"],
+a[href^="https://github.com/tasneemroza/moonlight-home"] {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease,
+                background-color 0.3s ease;
+}
+
+a[href^="https://moonlight-home.netlify.app"]:hover,
+a[href^="https://moonlight-home.netlify.app"]:focus-visible {
+    transform: translateY(-4px);
+    background-color: #d3c4e7;
+    box-shadow: 0 5px 22px rgba(190,171,221,0.35);
+}
+
+a[href^="https://github.com/tasneemroza/moonlight-home"]:hover,
+a[href^="https://github.com/tasneemroza/moonlight-home"]:focus-visible {
+    transform: translateY(-4px);
+    border-color: #b7a8d7;
+    background-color: rgba(183,168,215,0.08);
+    box-shadow: 0 5px 22px rgba(162,184,232,0.18);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    a[href^="https://moonlight-home.netlify.app"],
+    a[href^="https://github.com/tasneemroza/moonlight-home"] {
+        transition: none;
+        transform: none !important;
+    }
+}
+
