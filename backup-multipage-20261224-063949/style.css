@@ -1,0 +1,892 @@
+﻿:root {
+    --bg: #10121e;
+    --surface: #1b2030;
+    --text: #e8e2dc;
+    --muted: #a4a8ba;
+    --blue: #a2b8e8;
+    --warm: #c5a080;
+    --border: rgba(255,255,255,0.09);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 100px;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: "Segoe UI", Arial, sans-serif;
+    line-height: 1.8;
+    isolation: isolate;
+}
+
+/* Cozy cosmic background */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -20%;
+    z-index: -1;
+    pointer-events: none;
+    background:
+        radial-gradient(
+            ellipse at 20% 15%,
+            rgba(68,54,79,0.65),
+            transparent 40%
+        ),
+        radial-gradient(
+            ellipse at 80% 35%,
+            rgba(42,65,108,0.40),
+            transparent 45%
+        ),
+        radial-gradient(
+            ellipse at 85% 85%,
+            rgba(153,104,75,0.20),
+            transparent 40%
+        );
+    filter: blur(55px);
+    animation: ambient 24s ease-in-out infinite alternate;
+}
+
+@keyframes ambient {
+    from {
+        transform: translate(-2%, -1%) scale(1);
+    }
+    to {
+        transform: translate(2%, 3%) scale(1.08);
+    }
+}
+
+/* Navigation */
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 8%;
+    background: rgba(16,18,30,0.78);
+    backdrop-filter: blur(18px);
+    border-bottom: 1px solid var(--border);
+}
+
+.logo {
+    color: var(--warm);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    color: var(--muted);
+    transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: var(--warm);
+}
+
+/* Sections */
+
+section {
+    max-width: 1120px;
+    margin: auto;
+    padding: 100px 40px;
+}
+
+section h2 {
+    font-size: 30px;
+    font-weight: 600;
+    letter-spacing: -0.8px;
+    margin-bottom: 28px;
+}
+
+section p {
+    color: var(--muted);
+    max-width: 730px;
+    font-size: 16px;
+}
+
+/* Homepage */
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    position: relative;
+}
+
+.hero .intro {
+    color: var(--warm);
+    font-family: Consolas, monospace;
+    font-size: 15px;
+    letter-spacing: 1px;
+}
+
+.hero h1 {
+    font-size: clamp(42px, 8vw, 88px);
+    font-weight: 650;
+    letter-spacing: -3px;
+    line-height: 1.15;
+    margin: 18px 0;
+}
+
+.hero h2 {
+    color: var(--blue);
+    font-size: clamp(24px, 4vw, 42px);
+    font-weight: 400;
+    line-height: 1.4;
+}
+
+.hero p {
+    max-width: 610px;
+}
+
+.hero > * {
+    animation: entrance 0.9s ease both;
+}
+
+.hero > :nth-child(2) {
+    animation-delay: 0.12s;
+}
+
+.hero > :nth-child(3) {
+    animation-delay: 0.24s;
+}
+
+.hero > :nth-child(4) {
+    animation-delay: 0.36s;
+}
+
+.hero > :nth-child(5) {
+    animation-delay: 0.48s;
+}
+
+.hero > :nth-child(6) {
+    animation-delay: 0.6s;
+}
+
+@keyframes entrance {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    margin-top: 20px;
+    border: 1px solid rgba(197,160,128,0.55);
+    border-radius: 7px;
+    color: var(--warm);
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background: rgba(197,160,128,0.08);
+    transform: translateY(-2px);
+}
+
+/* University journey */
+
+.timeline {
+    position: relative;
+    border-left: 1px solid var(--warm);
+    padding: 28px 30px;
+    background: rgba(255,255,255,0.025);
+    border-radius: 0 12px 12px 0;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: -5px;
+    top: 38px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--warm);
+    box-shadow: 0 0 12px rgba(197,160,128,0.4);
+}
+
+/* Project cards */
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 24px;
+}
+
+.project-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background: linear-gradient(
+        145deg,
+        rgba(37,43,61,0.65),
+        rgba(22,25,39,0.8)
+    );
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 28px;
+    min-height: 250px;
+    text-align: left;
+    color: var(--text);
+    font: inherit;
+    cursor: pointer;
+    transition: all 0.35s ease;
+}
+
+.project-card h3 {
+    font-size: 21px;
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.project-card p {
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.project-card span {
+    color: var(--blue);
+    font-size: 13px;
+    margin-top: auto;
+}
+
+.project-card:hover,
+.project-card[aria-expanded="true"] {
+    transform: translateY(-5px);
+    border-color: rgba(162,184,232,0.4);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+}
+
+/* Project visuals */
+
+.project-visual {
+    width: 100%;
+    height: 145px;
+    margin-bottom: 22px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: rgba(10,14,24,0.45);
+}
+
+.project-visual svg,
+.project-visual img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.project-card:hover .project-visual svg,
+.project-card:hover .project-visual img {
+    transform: scale(1.04);
+}
+
+#project-details {
+    background: rgba(27,32,48,0.9);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 30px;
+    margin-top: 25px;
+}
+
+#project-details h3 {
+    color: var(--blue);
+    margin-bottom: 12px;
+}
+
+/* Technical skills */
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.skills span {
+    padding: 9px 18px;
+    background: rgba(162,184,232,0.05);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    font-family: Consolas, monospace;
+    color: var(--blue);
+    font-size: 13px;
+    transition: all 0.3s;
+}
+
+.skills span:hover {
+    background: rgba(162,184,232,0.12);
+    transform: translateY(-3px);
+}
+
+/* Scroll animations */
+
+.reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Contact */
+
+#contact {
+    text-align: center;
+}
+
+#contact p {
+    margin: auto;
+}
+
+footer {
+    padding: 35px;
+    text-align: center;
+    border-top: 1px solid var(--border);
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    color: var(--muted);
+}
+
+:focus-visible {
+    outline: 2px solid var(--blue);
+    outline-offset: 5px;
+}
+
+::selection {
+    background: var(--warm);
+    color: var(--bg);
+}
+
+/* Mobile responsive */
+
+@media (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .nav-links {
+        gap: 16px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    section {
+        padding: 70px 24px;
+    }
+
+    .hero h1 {
+        letter-spacing: -1.5px;
+    }
+
+    html {
+        scroll-padding-top: 150px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *, *::before, *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+
+    .reveal {
+        opacity: 1;
+        transform: none;
+    }
+}
+
+/* COSMIC CARTOON DEVELOPER */
+
+.hero {
+    padding-right: 400px;
+}
+
+.hero > .cosmic-developer {
+    position: absolute;
+    right: 25px;
+    top: 50%;
+    width: 340px;
+    transform: translateY(-50%);
+    animation: none;
+    filter: drop-shadow(0 15px 35px rgba(197,160,128,.15));
+}
+
+.cosmic-developer svg {
+    display: block;
+    width: 100%;
+    overflow: visible;
+}
+
+.moon-float {
+    animation: cosmic-float 6s ease-in-out infinite;
+    transform-origin: center;
+}
+
+.coding-arm {
+    transform-origin: 139px 151px;
+    animation: coding-motion 1.5s ease-in-out infinite;
+}
+
+.laptop-glow {
+    animation: screen-glow 3s ease-in-out infinite;
+}
+
+@keyframes cosmic-float {
+    0%, 100% {
+        transform: translateY(0) rotate(-2deg);
+    }
+    50% {
+        transform: translateY(-14px) rotate(2deg);
+    }
+}
+
+@keyframes coding-motion {
+    0%, 100% { transform: rotate(0deg); }
+    50% { transform: rotate(-3deg); }
+}
+
+@keyframes screen-glow {
+    0%, 100% { opacity: .35; }
+    50% { opacity: .8; }
+}
+
+@media (max-width: 950px) {
+    .hero {
+        padding-right: 24px;
+    }
+
+    .hero > .cosmic-developer {
+        position: relative;
+        top: auto;
+        right: auto;
+        transform: none;
+        order: 10;
+        width: min(280px, 100%);
+        margin: 30px auto 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cosmic-developer * {
+        animation: none !important;
+    }
+}
+
+
+/* INTERACTIVE ASTRONAUT */
+
+.cosmic-developer {
+    cursor: pointer;
+}
+
+.wave-arm {
+    transform-origin: 137px 151px;
+    transform: rotate(-65deg);
+    transition: transform 0.5s ease;
+}
+
+.cosmic-developer.greeting .wave-arm,
+.cosmic-developer:hover .wave-arm,
+.cosmic-developer:focus .wave-arm {
+    animation: astronaut-wave 0.65s ease-in-out infinite alternate;
+}
+
+@keyframes astronaut-wave {
+    from { transform: rotate(-12deg); }
+    to { transform: rotate(22deg); }
+}
+
+.astro-bubble {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 5;
+    padding: 10px 16px;
+    background: rgba(42,37,53,0.95);
+    color: #ead3b1;
+    border: 1px solid rgba(197,160,128,0.35);
+    border-radius: 14px 14px 14px 3px;
+    font-size: 13px;
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.4s, transform 0.4s;
+    pointer-events: none;
+}
+
+.cosmic-developer.greeting .astro-bubble,
+.cosmic-developer:hover .astro-bubble,
+.cosmic-developer:focus .astro-bubble {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.cosmic-developer:hover .laptop-glow,
+.cosmic-developer:focus .laptop-glow {
+    animation: none;
+    opacity: 1;
+    filter: drop-shadow(0 0 7px #b4c9e8);
+}
+
+.cosmic-developer.greeting .coding-arm,
+.cosmic-developer:hover .coding-arm {
+    animation: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .wave-arm {
+        animation: none !important;
+    }
+}
+
+
+/* Permanent happy female expression */
+
+.cosmic-developer .face-normal,
+.cosmic-developer .face-wink {
+    display: none !important;
+}
+
+.cosmic-developer .face-happy {
+    display: inline !important;
+    opacity: 1 !important;
+}
+
+.cosmic-developer .astro-cheek {
+    opacity: 0.85;
+}
+
+
+/* Improved astronaut movements */
+
+.wave-arm {
+    transform-origin: 137px 151px;
+    transform: rotate(-55deg);
+    transition: transform 0.6s ease;
+}
+
+.cosmic-developer.greeting .wave-arm,
+.cosmic-developer:hover .wave-arm,
+.cosmic-developer:focus .wave-arm {
+    animation: friendly-wave 0.75s ease-in-out infinite alternate;
+}
+
+@keyframes friendly-wave {
+    from { transform: rotate(-8deg); }
+    to { transform: rotate(20deg); }
+}
+
+.cosmic-developer {
+    isolation: isolate;
+}
+
+.cosmic-developer::before {
+    content: "";
+    position: absolute;
+    inset: 5%;
+    z-index: -1;
+    background: radial-gradient(
+        ellipse,
+        rgba(197,160,128,0.16),
+        rgba(110,90,145,0.08) 45%,
+        transparent 75%
+    );
+    filter: blur(28px);
+    pointer-events: none;
+}
+
+.cosmic-developer svg {
+    transition: scale 0.5s ease;
+}
+
+.cosmic-developer:hover svg {
+    scale: 1.04;
+}
+
+/* Always keep the happy expression */
+
+.cosmic-developer .face-normal,
+.cosmic-developer .face-wink {
+    display: none !important;
+}
+
+.cosmic-developer .face-happy {
+    opacity: 1 !important;
+    display: inline !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cosmic-developer .wave-arm {
+        animation: none !important;
+    }
+}
+
+
+/* REFINED COSMIC MASCOT */
+
+.cosmic-developer .moon-float {
+    animation: gentle-orbit 7s ease-in-out infinite;
+    transform-origin: 160px 145px;
+}
+
+.cosmic-developer .wave-arm {
+    transform-origin: 137px 145px;
+    transform: rotate(-48deg);
+    transition: transform 0.6s ease;
+}
+
+.cosmic-developer.greeting .wave-arm,
+.cosmic-developer:hover .wave-arm,
+.cosmic-developer:focus .wave-arm {
+    animation: soft-wave 0.7s ease-in-out infinite alternate;
+}
+
+.astro-head {
+    transform-origin: 157px 135px;
+    transition: transform 0.6s ease;
+}
+
+.cosmic-developer:hover .astro-head {
+    transform: rotate(7deg);
+}
+
+.cosmic-developer .coding-arm {
+    transform-origin: 178px 150px;
+    animation: soft-typing 0.8s ease-in-out infinite alternate;
+}
+
+.cosmic-developer .astro-bubble {
+    top: -12px;
+    right: -5px;
+    font-size: 11px;
+    padding: 8px 13px;
+}
+
+@keyframes gentle-orbit {
+    0%, 100% {
+        transform: translateY(0) rotate(-1deg);
+    }
+    50% {
+        transform: translateY(-10px) rotate(1deg);
+    }
+}
+
+@keyframes soft-wave {
+    from { transform: rotate(-5deg); }
+    to { transform: rotate(16deg); }
+}
+
+@keyframes soft-typing {
+    from { transform: rotate(-2deg); }
+    to { transform: rotate(3deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cosmic-developer * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+
+
+/* MY JOURNEY - COSMIC TIMELINE */
+
+.section-label {
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    letter-spacing: 2px;
+    color: var(--warm);
+    margin-bottom: 16px;
+}
+
+.journey-section .journey-title {
+    font-size: clamp(30px, 5vw, 46px);
+    font-weight: 600;
+    letter-spacing: -1.5px;
+    margin-bottom: 18px;
+}
+
+.journey-intro {
+    max-width: 650px;
+    margin-bottom: 55px;
+}
+
+.journey-track {
+    position: relative;
+    max-width: 850px;
+    padding-left: 65px;
+}
+
+.journey-track::before {
+    content: "";
+    position: absolute;
+    top: 20px;
+    bottom: 40px;
+    left: 20px;
+    width: 1px;
+    background: linear-gradient(
+        to bottom,
+        #c5a080,
+        #777e98,
+        rgba(197,160,128,0.12)
+    );
+}
+
+.journey-item {
+    position: relative;
+    margin-bottom: 28px;
+}
+
+.journey-node {
+    position: absolute;
+    left: -65px;
+    top: 24px;
+    width: 41px;
+    height: 41px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: #222536;
+    border: 1px solid rgba(197,160,128,0.5);
+    color: var(--warm);
+    font-family: Consolas, monospace;
+    font-size: 12px;
+    transition: all 0.4s ease;
+}
+
+.journey-content {
+    padding: 28px 32px;
+    border: 1px solid rgba(255,255,255,0.07);
+    border-radius: 12px;
+    background: linear-gradient(
+        135deg,
+        rgba(68,54,79,0.16),
+        rgba(27,32,48,0.3)
+    );
+    transition: transform 0.4s ease,
+                border-color 0.4s ease;
+}
+
+.journey-item:hover .journey-content {
+    transform: translateX(6px);
+    border-color: rgba(197,160,128,0.3);
+}
+
+.journey-item:hover .journey-node {
+    background: #393040;
+    box-shadow: 0 0 20px rgba(197,160,128,0.2);
+}
+
+.journey-period {
+    color: var(--warm);
+    font-size: 12px;
+    font-family: Consolas, monospace;
+}
+
+.journey-content h3 {
+    font-size: 23px;
+    font-weight: 550;
+    margin: 8px 0 12px;
+}
+
+.journey-content p {
+    font-size: 15px;
+}
+
+.journey-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.journey-tags span {
+    font-size: 11px;
+    color: var(--blue);
+    padding: 5px 12px;
+    border-radius: 5px;
+    background: rgba(162,184,232,0.06);
+    border: 1px solid rgba(162,184,232,0.12);
+}
+
+.journey-item.journey-pending {
+    opacity: 0;
+    transform: translateY(24px);
+}
+
+.journey-item {
+    transition: opacity 0.8s ease,
+                transform 0.8s ease;
+}
+
+@media (max-width: 600px) {
+    .journey-track {
+        padding-left: 45px;
+    }
+
+    .journey-track::before {
+        left: 14px;
+    }
+
+    .journey-node {
+        left: -45px;
+        width: 29px;
+        height: 29px;
+        font-size: 10px;
+    }
+
+    .journey-content {
+        padding: 20px;
+    }
+
+    .journey-content h3 {
+        font-size: 19px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .journey-item.journey-pending {
+        opacity: 1;
+        transform: none;
+    }
+}
+

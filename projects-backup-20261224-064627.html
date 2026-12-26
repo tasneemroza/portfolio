@@ -1,0 +1,230 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Tasneem Roza</title>
+    <link rel="stylesheet" href="style.css">
+<style id="transition-fix">
+    html { background: #10121e; }
+    html.transition-loading body {
+        visibility: hidden;
+    }
+</style>
+<script>
+    document.documentElement.classList.add("transition-loading");
+
+    window.addEventListener("DOMContentLoaded", function () {
+        requestAnimationFrame(function () {
+            document.documentElement.classList.remove("transition-loading");
+        });
+    });
+
+    setTimeout(function () {
+        document.documentElement.classList.remove("transition-loading");
+    }, 1500);
+</script>
+</head>
+
+<body class="inner-page">
+
+    <nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="journey.html">My Journey</a><a href="projects.html" class="active" aria-current="page">Projects</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div></nav>
+
+    <main class="page-content">
+        <section id="projects" class="project-gallery">
+
+    <div class="section-label">SELECTED WORK</div>
+
+    <h2 class="gallery-title">From ideas to reality.</h2>
+
+    <p class="gallery-intro">
+        A collection of projects that reflect my curiosity,
+        technical growth and passion for solving real-world problems.
+    </p>
+
+    <div class="gallery-grid">
+
+        <a href="floorsense.html" class="gallery-card">
+
+            <div class="project-art art-ai">
+                <span class="project-number">01</span>
+
+                <svg viewBox="0 0 300 180">
+                    <g fill="none" stroke="#a2b8e8" stroke-width="1.5">
+
+                        <path d="M75 110 L150 75 L225 110 L150 145 Z"/>
+                        <path d="M75 85 L150 50 L225 85 L150 120 Z"/>
+                        <path d="M75 60 L150 25 L225 60 L150 95 Z"/>
+
+                        <path d="M125 30 Q150 5 175 30"/>
+                        <path d="M135 37 Q150 20 165 37"/>
+
+                        <circle cx="150" cy="45" r="3"
+                                fill="#c5a080"/>
+
+                    </g>
+                </svg>
+
+            </div>
+
+            <div class="gallery-info">
+
+                <span class="project-category">
+                    ARTIFICIAL INTELLIGENCE
+                </span>
+
+                <h3>FloorSense AI</h3>
+
+                <p>
+                    Predicting indoor building floors using
+                    Wi-Fi signal data and machine learning.
+                </p>
+
+                <div class="gallery-tags">
+                    <span>Python</span>
+                    <span>Scikit-learn</span>
+                    <span>Streamlit</span>
+                </div>
+
+                <span class="project-open">
+                    Explore project &rarr;
+                </span>
+
+            </div>
+        </a>
+
+        <a href="people-counter.html" class="gallery-card">
+
+            <div class="project-art art-iot">
+
+                <span class="project-number">02</span>
+
+                <svg viewBox="0 0 300 180">
+
+                    <g fill="none" stroke="#a2b8e8"
+                       stroke-width="2" stroke-linecap="round">
+
+                        <rect x="95" y="35" width="110"
+                              height="120" rx="4"/>
+
+                        <circle cx="150" cy="70" r="13"/>
+
+                        <path d="M150 83 V120
+                                 M125 100 L150 90 L175 100
+                                 M150 120 L130 145
+                                 M150 120 L170 145"/>
+
+                        <path d="M55 90 H85 M75 80 L85 90 L75 100"/>
+                        <path d="M215 90 H245 M235 80 L245 90 L235 100"/>
+
+                        <circle cx="95" cy="65" r="5"
+                                fill="#c5a080"/>
+                        <circle cx="205" cy="65" r="5"
+                                fill="#c5a080"/>
+
+                    </g>
+
+                </svg>
+
+            </div>
+
+            <div class="gallery-info">
+
+                <span class="project-category">
+                    INTERNET OF THINGS
+                </span>
+
+                <h3>Smart People Counter</h3>
+
+                <p>
+                    Occupancy-based lighting and people counting
+                    using connected sensors.
+                </p>
+
+                <div class="gallery-tags">
+                    <span>ESP32</span>
+                    <span>MQTT</span>
+                    <span>Home Assistant</span>
+                </div>
+
+                <span class="project-open">
+                    Explore project &rarr;
+                </span>
+
+            </div>
+
+        </a>
+
+        <a href="greenhouse.html" class="gallery-card">
+
+            <div class="project-art art-green">
+
+                <span class="project-number">03</span>
+
+                <svg viewBox="0 0 300 180">
+
+                    <g fill="none" stroke="#a9c5b1"
+                       stroke-width="2" stroke-linecap="round">
+
+                        <path d="M75 155 V75 L150 20
+                                 L225 75 V155 Z"/>
+
+                        <path d="M75 75 H225 M150 20 V155"/>
+
+                        <path d="M150 145 V95"/>
+
+                        <path d="M150 115
+                                 Q110 115 110 85
+                                 Q150 85 150 115Z"/>
+
+                        <path d="M150 100
+                                 Q190 100 190 70
+                                 Q150 70 150 100Z"/>
+
+                    </g>
+
+                </svg>
+
+            </div>
+
+            <div class="gallery-info">
+
+                <span class="project-category">
+                    SMART TECHNOLOGY
+                </span>
+
+                <h3>Smart Greenhouse</h3>
+
+                <p>
+                    Exploring intelligent technology
+                    for greenhouse environments.
+                </p>
+
+                <div class="gallery-tags">
+                    <span>IoT</span>
+                    <span>Smart Systems</span>
+                </div>
+
+                <span class="project-open">
+                    Explore project &rarr;
+                </span>
+
+            </div>
+
+        </a>
+
+    </div>
+
+</section>
+    </main>
+
+    <footer>
+        Tasneem Roza | Personal Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+

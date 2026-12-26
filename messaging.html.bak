@@ -1,0 +1,182 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instant Messaging System | Tasneem Roza</title>
+    <link rel="stylesheet" href="style.css">
+<style id="transition-fix">
+    html { background: #10121e; }
+    html.transition-loading body {
+        visibility: hidden;
+    }
+</style>
+<script>
+    document.documentElement.classList.add("transition-loading");
+
+    window.addEventListener("DOMContentLoaded", function () {
+        requestAnimationFrame(function () {
+            document.documentElement.classList.remove("transition-loading");
+        });
+    });
+
+    setTimeout(function () {
+        document.documentElement.classList.remove("transition-loading");
+    }, 1500);
+</script>
+</head>
+
+<body class="inner-page">
+
+    <nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="journey.html">My Journey</a><a href="projects.html" class="active" aria-current="page">Projects</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div></nav>
+
+    <main class="page-content">
+        <section id="messaging" class="case-study">
+
+    <a href="projects.html" class="back-link">
+        &larr; Back to Projects
+    </a>
+
+    <header class="case-header">
+
+        <div class="section-label">
+            04 / NETWORKING AND SYSTEM DEPLOYMENT
+        </div>
+
+        <h1>Instant Messaging System</h1>
+
+        <p class="case-subtitle">
+            Network-Based Communication System Deployment
+        </p>
+
+        <div class="gallery-tags">
+            <span>Networking</span>
+            <span>System Configuration</span>
+            <span>Communication</span>
+            <span>Deployment</span>
+        </div>
+
+    </header>
+
+    <div class="case-meta">
+
+        <div>
+            <small>PROJECT TYPE</small>
+            <strong>Academic Project</strong>
+        </div>
+
+        <div>
+            <small>DOMAIN</small>
+            <strong>Networking</strong>
+        </div>
+
+        <div>
+            <small>FOCUS</small>
+            <strong>System Deployment</strong>
+        </div>
+
+    </div>
+
+    <article class="case-block">
+
+        <h2>01. Project overview</h2>
+
+        <p>
+            This project focused on deploying and
+            configuring an instant messaging system
+            to enable communication between users
+            within a network environment.
+        </p>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>02. Project objective</h2>
+
+        <p>
+            The objective was to establish a messaging
+            environment where users could communicate
+            through connected systems.
+        </p>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>03. Communication concept</h2>
+
+        <div class="architecture-flow">
+
+            <div class="architecture-node">
+                <small>01</small>
+                <strong>Sender</strong>
+                <span>Message creation</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>02</small>
+                <strong>Messaging System</strong>
+                <span>Network communication</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>03</small>
+                <strong>Receiver</strong>
+                <span>Message delivery</span>
+            </div>
+
+        </div>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>04. Technical focus</h2>
+
+        <div class="model-grid">
+
+            <div class="model-card">
+                <h3>System Deployment</h3>
+                <p>
+                    Setting up a network-based
+                    messaging environment.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Network Communication</h3>
+                <p>
+                    Enabling communication between
+                    connected users.
+                </p>
+            </div>
+
+        </div>
+
+    </article>
+
+    <a href="projects.html" class="back-link">
+        &larr; Explore other projects
+    </a>
+
+</section>
+    </main>
+
+    <footer>
+        Tasneem Roza | Personal Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+

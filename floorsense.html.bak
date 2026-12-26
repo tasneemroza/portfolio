@@ -1,0 +1,232 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FloorSense AI | Tasneem Roza</title>
+    <link rel="stylesheet" href="style.css">
+<style id="transition-fix">
+    html { background: #10121e; }
+    html.transition-loading body {
+        visibility: hidden;
+    }
+</style>
+<script>
+    document.documentElement.classList.add("transition-loading");
+
+    window.addEventListener("DOMContentLoaded", function () {
+        requestAnimationFrame(function () {
+            document.documentElement.classList.remove("transition-loading");
+        });
+    });
+
+    setTimeout(function () {
+        document.documentElement.classList.remove("transition-loading");
+    }, 1500);
+</script>
+</head>
+
+<body class="inner-page">
+
+    <nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="journey.html">My Journey</a><a href="projects.html" class="active" aria-current="page">Projects</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div></nav>
+
+    <main class="page-content">
+        <section id="floorsense" class="case-study">
+
+    <a href="projects.html" class="back-link">
+        &larr; Back to Projects
+    </a>
+
+    <header class="case-header">
+
+        <div class="section-label">
+            01 / ARTIFICIAL INTELLIGENCE
+        </div>
+
+        <h1>FloorSense AI</h1>
+
+        <p class="case-subtitle">
+            Wi-Fi-Based Indoor Floor Prediction
+            Using Machine Learning
+        </p>
+
+        <div class="gallery-tags">
+            <span>Python</span>
+            <span>Scikit-learn</span>
+            <span>Streamlit</span>
+            <span>Pandas</span>
+        </div>
+
+    </header>
+
+    <div class="case-meta">
+
+        <div>
+            <small>PROJECT TYPE</small>
+            <strong>Individual Academic Project</strong>
+        </div>
+
+        <div>
+            <small>COURSE</small>
+            <strong>AI Applications</strong>
+        </div>
+
+        <div>
+            <small>DOMAIN</small>
+            <strong>Machine Learning</strong>
+        </div>
+
+    </div>
+
+    <article class="case-block">
+
+        <h2>01. Project overview</h2>
+
+        <p>
+            FloorSense AI explores how machine learning
+            can predict a user's floor inside a building
+            using Wi-Fi signal strength measurements.
+            The project focuses on indoor positioning,
+            where traditional GPS may be unreliable.
+        </p>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>02. The problem</h2>
+
+        <p>
+            Identifying a user's location inside a
+            multi-story building can be challenging.
+            FloorSense AI investigates whether patterns
+            in Wi-Fi received signal strength can help
+            identify the correct building floor.
+        </p>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>03. Dataset and approach</h2>
+
+        <p>
+            The project uses the UJIIndoorLoc dataset
+            from the UCI Machine Learning Repository.
+            The approach focuses on Wi-Fi signal strength
+            features and floor classification within
+            a selected building.
+        </p>
+
+        <a class="case-link"
+           href="https://archive.ics.uci.edu/dataset/310/ujiindoorloc"
+           target="_blank" rel="noopener noreferrer">
+            View original dataset &nearr;
+        </a>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>04. System architecture</h2>
+
+        <div class="architecture-flow">
+
+            <div class="architecture-node">
+                <small>01</small>
+                <strong>Wi-Fi Data</strong>
+                <span>RSSI measurements</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>02</small>
+                <strong>Preprocessing</strong>
+                <span>Feature preparation</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>03</small>
+                <strong>ML Models</strong>
+                <span>Classification</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>04</small>
+                <strong>Prediction</strong>
+                <span>Building floor</span>
+            </div>
+
+        </div>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>05. Machine learning models</h2>
+
+        <div class="model-grid">
+
+            <div class="model-card">
+
+                <h3>K-Nearest Neighbors</h3>
+
+                <p>
+                    Classifies the floor based on similar
+                    Wi-Fi signal patterns in the dataset.
+                </p>
+
+            </div>
+
+            <div class="model-card">
+
+                <h3>Random Forest</h3>
+
+                <p>
+                    Combines multiple decision trees
+                    to classify indoor building floors.
+                </p>
+
+            </div>
+
+        </div>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>06. Development focus</h2>
+
+        <p>
+            The project brings together data preparation,
+            machine learning classification, model
+            evaluation and an interactive application
+            interface using Streamlit.
+        </p>
+
+    </article>
+
+    <a href="projects.html" class="back-link">
+        &larr; Explore other projects
+    </a>
+
+</section>
+    </main>
+
+    <footer>
+        Tasneem Roza | Personal Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+

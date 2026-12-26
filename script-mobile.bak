@@ -1,0 +1,138 @@
+﻿
+/* Friendly cosmic developer */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const astronaut = document.querySelector(".cosmic-developer");
+    const bubble = document.querySelector(".astro-bubble");
+
+    if (!astronaut || !bubble) return;
+
+    // Welcome visitors
+    astronaut.classList.add("greeting");
+    bubble.textContent = "Hey, welcome!";
+
+    setTimeout(function () {
+        astronaut.classList.remove("greeting");
+    }, 3500);
+
+    // React to mouse and keyboard
+    function greetVisitor() {
+        bubble.textContent = "Let's build something!";
+    }
+
+    astronaut.addEventListener("mouseenter", greetVisitor);
+    astronaut.addEventListener("focus", greetVisitor);
+
+    // React to mobile taps
+    astronaut.addEventListener("click", function () {
+        bubble.textContent = "Thanks for stopping by!";
+        astronaut.classList.add("greeting");
+
+        setTimeout(function () {
+            astronaut.classList.remove("greeting");
+        }, 3000);
+    });
+
+});
+
+
+/* Journey scroll animation */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    const items = document.querySelectorAll(".journey-item");
+
+    if (!("IntersectionObserver" in window)) return;
+
+    if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+
+    const observer = new IntersectionObserver(function (entries) {
+
+        entries.forEach(function (entry) {
+
+            if (entry.isIntersecting) {
+                entry.target.classList.remove("journey-pending");
+                observer.unobserve(entry.target);
+            }
+
+        });
+
+    }, {
+        threshold: 0.12
+    });
+
+    items.forEach(function (item) {
+        item.classList.add("journey-pending");
+        observer.observe(item);
+    });
+
+});
+
+
+/* Cosmic page navigation */
+
+document.addEventListener("DOMContentLoaded", function () {
+
+    if (window.matchMedia(
+        "(prefers-reduced-motion: reduce)"
+    ).matches) return;
+
+    const overlay = document.createElement("div");
+
+    overlay.className = "page-transition entering";
+    overlay.setAttribute("aria-hidden", "true");
+
+    document.body.appendChild(overlay);
+
+    let navigating = false;
+
+    document.addEventListener("click", function (event) {
+
+        const link = event.target.closest("a[href]");
+
+        if (!link || event.defaultPrevented) return;
+
+        if (event.ctrlKey || event.metaKey ||
+            event.shiftKey || event.altKey ||
+            event.button !== 0) return;
+
+        if (link.hasAttribute("download")) return;
+
+        if (link.target && link.target !== "_self") return;
+
+        const href = link.getAttribute("href");
+
+        if (!/^(index|about|journey|projects|skills|contact|floorsense|people-counter|greenhouse|messaging)\.html(?:#.*)?$/i.test(href)) return;
+
+        if (link.href === window.location.href) return;
+
+        event.preventDefault();
+
+        if (navigating) return;
+
+        navigating = true;
+
+        document.body.classList.add("page-leaving");
+
+        overlay.className = "page-transition leaving";
+
+        setTimeout(function () {
+            window.location.href = link.href;
+        }, 550);
+
+    });
+
+    window.addEventListener("pageshow", function (event) {
+
+        if (event.persisted) {
+            navigating = false;
+            document.body.classList.remove("page-leaving");
+            overlay.className = "page-transition entering";
+        }
+
+    });
+
+});
+
+

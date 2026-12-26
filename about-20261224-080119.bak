@@ -1,0 +1,146 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me | Tasneem Roza</title>
+    <link rel="stylesheet" href="style.css">
+<style id="transition-fix">
+    html { background: #10121e; }
+    html.transition-loading body {
+        visibility: hidden;
+    }
+</style>
+<script>
+    document.documentElement.classList.add("transition-loading");
+
+    window.addEventListener("DOMContentLoaded", function () {
+        requestAnimationFrame(function () {
+            document.documentElement.classList.remove("transition-loading");
+        });
+    });
+
+    setTimeout(function () {
+        document.documentElement.classList.remove("transition-loading");
+    }, 1500);
+</script>
+</head>
+
+<body class="inner-page">
+
+    <nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html">Home</a><a href="about.html" class="active" aria-current="page">About</a><a href="journey.html">My Journey</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div></nav>
+
+    <main class="page-content">
+        <section id="about" class="about-section">
+
+    <div class="section-label">01 / GET TO KNOW ME</div>
+
+    <h1>Behind the code.</h1>
+
+    <div class="about-layout">
+
+        <div class="about-story">
+
+            <h2>Hi, I'm Tasneem Roza.</h2>
+
+            <p>
+                I am an Information Technology student
+                at South-Eastern Finland University of
+                Applied Sciences (Xamk), with an interest
+                in software development, emerging
+                technologies and digital business.
+            </p>
+
+            <p>
+                I enjoy exploring how technology can
+                solve everyday problems. Through my
+                studies and academic projects, I have
+                gained practical experience in software
+                development, artificial intelligence,
+                IoT and IT infrastructure.
+            </p>
+
+            <p>
+                Beyond technical development, I am
+                interested in understanding how technology
+                connects with people, organizations and
+                business needs.
+            </p>
+
+            <p>
+                I value curiosity, collaboration and
+                continuous learning. I am looking for
+                internship opportunities where I can
+                contribute, gain professional experience
+                and grow within the ICT industry.
+            </p>
+
+        </div>
+
+        <div class="about-photo">
+            <img src="portfolio-profile.png"
+     alt="Tasneem Roza"
+     class="profile-photo">
+        </div>
+
+    </div>
+
+    <div class="about-facts">
+
+        <article class="fact-card">
+            <small>EDUCATION</small>
+            <h3>Bachelor of Information Technology</h3>
+            <p>Xamk, Finland</p>
+        </article>
+
+        <article class="fact-card">
+            <small>CAREER INTERESTS</small>
+            <h3>Technology &amp; Business</h3>
+            <p>Digital solutions and innovation</p>
+        </article>
+
+        <article class="fact-card">
+            <small>LANGUAGES</small>
+            <h3>Multilingual Communication</h3>
+            <p>Bangla, English, Hindi, Urdu and basic Finnish</p>
+        </article>
+
+        <article class="fact-card">
+            <small>PERSONAL INTERESTS</small>
+            <h3>Life Beyond Technology</h3>
+            <p>Photography, debating and football</p>
+        </article>
+
+    </div>
+
+    <div class="about-quote">
+        <p>
+            "I believe technology becomes meaningful
+            when it creates value for people."
+        </p>
+    </div>
+
+    <div class="about-actions">
+        <a href="journey.html" class="github-button">
+            Explore my journey &rarr;
+        </a>
+
+        <a href="contact.html" class="github-button">
+            Let's connect &rarr;
+        </a>
+    </div>
+
+</section>
+    </main>
+
+    <footer>
+        Tasneem Roza | Personal Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+

@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Tasneem Roza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="inner-page">
+
+    <nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="journey.html">My Journey</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="contact.html" class="active" aria-current="page">Contact</a></div></nav>
+
+    <main class="page-content">
+        <section id="contact">
+            <h2>05. Let's Connect</h2>
+            <p>
+                Open to internships, collaborations,
+                and new learning opportunities.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        Tasneem Roza | Personal Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

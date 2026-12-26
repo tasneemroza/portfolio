@@ -1,0 +1,266 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasneem Roza | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+<style id="transition-fix">
+    html { background: #10121e; }
+    html.transition-loading body {
+        visibility: hidden;
+    }
+</style>
+<script>
+    document.documentElement.classList.add("transition-loading");
+
+    window.addEventListener("DOMContentLoaded", function () {
+        requestAnimationFrame(function () {
+            document.documentElement.classList.remove("transition-loading");
+        });
+    });
+
+    setTimeout(function () {
+        document.documentElement.classList.remove("transition-loading");
+    }, 1500);
+</script>
+</head>
+<body class="home-polish">
+
+    <nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html" class="active" aria-current="page">Home</a><a href="about.html">About</a><a href="journey.html">My Journey</a><a href="projects.html">Projects</a><a href="skills.html">Skills</a><a href="certifications.html">Certifications</a><a href="contact.html">Contact</a></div></nav>
+
+    <main>
+        <section id="home" class="hero">
+<div class="cosmic-developer" tabindex="0" role="img"
+     aria-label="Friendly animated astronaut">
+<div class="astro-bubble">Hey, welcome!</div>
+
+<svg viewBox="0 0 320 290" xmlns="http://www.w3.org/2000/svg">
+
+<defs>
+    <linearGradient id="softMoon" x2="1" y2="1">
+        <stop stop-color="#f0d9b8"/>
+        <stop offset="1" stop-color="#b58e75"/>
+    </linearGradient>
+</defs>
+
+<g class="moon-float">
+
+    <!-- Crescent moon -->
+    <path d="M162 22 A121 121 0 1 0 284 205
+             A105 105 0 0 1 162 22Z"
+          class="cozy-moonlight" fill="url(#softMoon)"/>
+
+    <circle cx="65" cy="155" r="11"
+            fill="#b58e75" opacity=".3"/>
+    <circle cx="105" cy="225" r="7"
+            fill="#b58e75" opacity=".3"/>
+
+    <!-- Backpack -->
+    <rect x="114" y="126" width="35" height="66"
+          rx="14" fill="#9094ad"/>
+
+    <!-- Rounded spacesuit -->
+    <path d="M135 130 Q165 119 188 144
+             L195 192 Q166 212 135 190Z"
+          fill="#e9e5e0" stroke="#b9b8c5"
+          stroke-width="2"/>
+
+    <!-- Sitting legs -->
+    <path d="M148 183 Q159 206 185 206 L200 216"
+          fill="none" stroke="#dedbe1"
+          stroke-width="24" stroke-linecap="round"/>
+
+    <path d="M175 184 Q203 186 215 210"
+          fill="none" stroke="#bfc2ce"
+          stroke-width="21" stroke-linecap="round"/>
+
+    <rect x="184" y="205" width="31" height="17"
+          rx="8" fill="#9298b1"/>
+
+    <rect x="205" y="202" width="28" height="17"
+          rx="8" fill="#9298b1"/>
+
+    <!-- Waving arm -->
+    <g class="wave-arm">
+        <path d="M137 145 Q114 158 105 134 L100 121"
+              fill="none" stroke="#e9e5e0"
+              stroke-width="16" stroke-linecap="round"/>
+
+        <path d="M93 124 Q86 116 88 109
+                 Q90 105 94 111 L95 103
+                 Q99 98 102 104 L105 110
+                 Q111 106 113 113
+                 Q113 126 103 129Z"
+              fill="#e9e5e0"
+              stroke="#b9b8c5" stroke-width="1.5"/>
+    </g>
+
+    <!-- Animated head -->
+    <g class="astro-head">
+
+        <circle cx="157" cy="91" r="53"
+                fill="#eeeae5" stroke="#c6c5cf"
+                stroke-width="2"/>
+
+        <ellipse cx="162" cy="92" rx="40" ry="40"
+                 fill="#343f58"/>
+
+        <!-- Hair -->
+        <path d="M135 115 Q116 56 160 56
+                 Q205 53 191 119Z"
+              fill="#594039"/>
+
+        <!-- Face -->
+        <ellipse cx="162" cy="94" rx="26" ry="29"
+                 fill="#dfb69d"/>
+
+        <path d="M137 87 Q128 58 160 60
+                 Q190 58 189 87
+                 Q169 82 156 72 Q149 82 137 87Z"
+              fill="#594039"/>
+
+        <!-- Permanently happy closed eyes -->
+        <path d="M145 94 Q151 85 157 94
+                 M169 94 Q175 85 181 94"
+              fill="none" stroke="#342b30"
+              stroke-width="2.5"
+              stroke-linecap="round"/>
+
+        <!-- Cheeks -->
+        <ellipse cx="145" cy="104" rx="6" ry="3"
+                 fill="#c98286"/>
+
+        <ellipse cx="180" cy="104" rx="6" ry="3"
+                 fill="#c98286"/>
+
+        <!-- Happy smile -->
+        <path d="M154 107 Q162 111 170 107
+                 Q162 122 154 107Z"
+              fill="#814951"/>
+
+        <!-- Visor reflection -->
+        <path d="M130 75 Q136 63 148 59"
+              stroke="#fff" opacity=".4"
+              stroke-width="4" fill="none"
+              stroke-linecap="round"/>
+
+    </g>
+
+    <!-- Typing arm -->
+    <g class="coding-arm">
+        <path d="M178 150 Q193 166 184 177"
+              fill="none" stroke="#e9e5e0"
+              stroke-width="15" stroke-linecap="round"/>
+    </g>
+
+    <!-- Laptop -->
+    <g class="astro-laptop">
+        <path d="M178 180 L192 145
+                 L242 145 L228 180Z"
+              fill="#8d95b1" stroke="#c0c6d9"
+              stroke-width="2"/>
+
+        <path class="laptop-glow"
+              d="M195 150 L235 150
+                 L224 175 L185 175Z"
+              fill="#b6c8df"/>
+
+        <rect x="166" y="180" width="66" height="6"
+              rx="3" fill="#9298b1"/>
+    </g>
+
+</g>
+</svg>
+</div>
+            <p class="intro">Hello, my name is</p>
+            <h1>Tasneem Roza.</h1>
+            <h2>Turning curiosity into technology.</h2>
+            <p>
+                I am an Information Technology student at Xamk,
+                Finland, passionate about technology, innovation,
+                and solving real-world problems.
+            </p>
+            <a class="btn" href="projects.html">Explore my work</a>
+            <a class="btn" href="journey.html">Discover my journey</a>
+
+<div class="cozy-code-signature">
+    <span class="cozy-code-bracket">&lt;</span>
+    <span>keep learning</span>
+    <span class="cozy-code-bracket">/&gt;</span>
+    <span class="cozy-code-cursor" aria-hidden="true"></span>
+</div>
+
+        </section>
+
+        
+
+        
+
+        
+
+        
+
+        
+    <a class="home-scroll-hint" href="#availability">
+    SCROLL TO EXPLORE
+    <span aria-hidden="true">&darr;</span>
+</a>
+<section id="availability" class="availability-section">
+
+    <div class="availability-status">
+        <span class="availability-dot"></span>
+        Open to internship opportunities
+    </div>
+
+    <h2>Let's build something meaningful.</h2>
+
+    <p>
+        I am interested in opportunities that connect
+        technology, innovation and business, where I can
+        apply my knowledge, contribute to real projects
+        and continue developing my professional skills.
+    </p>
+
+    <div class="availability-tags">
+        <span>Software Development</span>
+        <span>Business IT</span>
+        <span>IT Consulting</span>
+        <span>Data &amp; AI</span>
+    </div>
+
+    <div class="availability-actions">
+        <a href="contact.html" class="availability-primary">
+            Get in touch &rarr;
+        </a>
+
+        <a href="Tasneem_Roza_CV.pdf"
+           class="availability-secondary"
+           target="_blank"
+           rel="noopener noreferrer">
+            View my CV
+        </a>
+    </div>
+
+</section>
+</main>
+
+    <footer>
+        Designed and developed by Tasneem Roza.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,212 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasneem Roza | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a class="logo" href="#home">TR.</a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#journey">My Journey</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+<div class="cosmic-developer" role="img"
+     aria-label="Cartoon astronaut coding on a crescent moon">
+
+<svg viewBox="0 0 320 320" xmlns="http://www.w3.org/2000/svg">
+
+    <defs>
+        <linearGradient id="moonColor" x2="1" y2="1">
+            <stop stop-color="#ead3b1"/>
+            <stop offset="1" stop-color="#a78269"/>
+        </linearGradient>
+
+        <linearGradient id="visorColor" x2="1" y2="1">
+            <stop stop-color="#566780"/>
+            <stop offset="1" stop-color="#202638"/>
+        </linearGradient>
+    </defs>
+
+    <g class="moon-float">
+
+        <!-- Crescent moon -->
+        <path d="M170 28
+                 A130 130 0 1 0 283 225
+                 A108 108 0 0 1 170 28Z"
+              fill="url(#moonColor)"/>
+
+        <!-- Moon craters -->
+        <circle cx="65" cy="170" r="13"
+                fill="#b7977d" opacity=".45"/>
+        <circle cx="94" cy="235" r="8"
+                fill="#b7977d" opacity=".45"/>
+
+        <g class="astronaut">
+
+            <!-- Backpack -->
+            <rect x="110" y="130" width="38"
+                  height="68" rx="14" fill="#8b91a8"/>
+
+            <!-- Spacesuit -->
+            <rect x="126" y="130" width="65"
+                  height="80" rx="24" fill="#e1dfdc"/>
+
+            <!-- Legs -->
+            <path d="M145 192 Q135 225 170 229"
+                  fill="none" stroke="#dedbd8"
+                  stroke-width="24" stroke-linecap="round"/>
+
+            <path d="M174 192 Q200 207 190 235"
+                  fill="none" stroke="#bfc2ce"
+                  stroke-width="22" stroke-linecap="round"/>
+
+            <!-- Boots -->
+            <rect x="155" y="220" width="32"
+                  height="18" rx="9" fill="#8b91a8"/>
+
+            <rect x="180" y="228" width="32"
+                  height="18" rx="9" fill="#8b91a8"/>
+
+            <!-- Helmet -->
+            <circle cx="157" cy="98" r="49"
+                    fill="#e7e3df"/>
+
+            <ellipse cx="168" cy="99" rx="35" ry="33"
+                     fill="url(#visorColor)"/>
+
+            <!-- Helmet reflection -->
+            <path d="M145 88 Q154 72 172 76"
+                  stroke="#b8cce8" stroke-width="5"
+                  stroke-linecap="round" fill="none"
+                  opacity=".65"/>
+
+            <!-- Arm -->
+            <g class="coding-arm">
+                <path d="M139 151 Q124 180 179 183"
+                      fill="none" stroke="#d7d8df"
+                      stroke-width="18"
+                      stroke-linecap="round"/>
+
+                <circle cx="179" cy="183" r="10"
+                        fill="#a5a9bc"/>
+            </g>
+
+            <!-- Laptop -->
+            <g>
+                <path d="M178 184 L190 146
+                         L241 146 L228 184Z"
+                      fill="#777e98"
+                      stroke="#aab1c6" stroke-width="2"/>
+
+                <path class="laptop-glow"
+                      d="M192 151 L234 151
+                         L225 179 L183 179Z"
+                      fill="#b4c9e8" opacity=".45"/>
+
+                <rect x="164" y="184" width="66"
+                      height="6" rx="3" fill="#9ba3bb"/>
+            </g>
+
+        </g>
+    </g>
+</svg>
+</div>
+            <p class="intro">Hello, my name is</p>
+            <h1>Tasneem Roza.</h1>
+            <h2>Turning curiosity into technology.</h2>
+            <p>
+                I am an Information Technology student at Xamk,
+                Finland, passionate about technology, innovation,
+                and solving real-world problems.
+            </p>
+            <a class="btn" href="#projects">Explore my work</a>
+            <a class="btn" href="#journey">Discover my journey</a>
+        </section>
+
+        <section id="about">
+            <h2>01. About Me</h2>
+            <p>
+                I enjoy exploring new technologies, developing
+                practical solutions, and connecting IT with business.
+                I am currently looking for opportunities to grow
+                through internships and professional experience.
+            </p>
+        </section>
+
+        <section id="journey">
+            <h2>02. My University Journey</h2>
+            <div class="timeline">
+                <h3>Xamk University of Applied Sciences</h3>
+                <p>Bachelor's Degree in Information Technology</p>
+                <p>Mikkeli, Finland</p>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>03. Featured Projects</h2>
+
+            <div class="project-grid">
+                <button class="project-card" data-project="greenhouse">
+                    <h3>Smart Greenhouse</h3>
+                    <p>IoT and smart automation</p>
+                    <span>Explore project +</span>
+                </button>
+
+                <button class="project-card" data-project="floorsense">
+                    <h3>FloorSense AI</h3>
+                    <p>Machine learning and indoor positioning</p>
+                    <span>Explore project +</span>
+                </button>
+
+                <button class="project-card" data-project="counter">
+                    <h3>Smart People Counter</h3>
+                    <p>Occupancy-based lighting system</p>
+                    <span>Explore project +</span>
+                </button>
+            </div>
+
+            <div id="project-details" hidden></div>
+        </section>
+
+        <section id="skills">
+            <h2>04. Technical Skills</h2>
+            <div class="skills">
+                <span>Python</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>IoT</span>
+                <span>Machine Learning</span>
+                <span>Networking</span>
+                <span>Git</span>
+                <span>SQL</span>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>05. Let's Connect</h2>
+            <p>
+                Open to internships, collaborations,
+                and new learning opportunities.
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        Designed and developed by Tasneem Roza.
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

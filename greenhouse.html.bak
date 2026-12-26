@@ -1,0 +1,313 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Greenhouse | Tasneem Roza</title>
+    <link rel="stylesheet" href="style.css">
+<style id="transition-fix">
+    html { background: #10121e; }
+    html.transition-loading body {
+        visibility: hidden;
+    }
+</style>
+<script>
+    document.documentElement.classList.add("transition-loading");
+
+    window.addEventListener("DOMContentLoaded", function () {
+        requestAnimationFrame(function () {
+            document.documentElement.classList.remove("transition-loading");
+        });
+    });
+
+    setTimeout(function () {
+        document.documentElement.classList.remove("transition-loading");
+    }, 1500);
+</script>
+</head>
+
+<body class="inner-page">
+
+    <nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="journey.html">My Journey</a><a href="projects.html" class="active" aria-current="page">Projects</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div></nav>
+
+    <main class="page-content">
+        <section id="greenhouse" class="case-study">
+
+    <a href="projects.html" class="back-link">
+        &larr; Back to Projects
+    </a>
+
+    <header class="case-header">
+
+        <div class="section-label">
+            03 / FULL-STACK SOFTWARE DEVELOPMENT
+        </div>
+
+        <h1>Smart Greenhouse</h1>
+
+        <p class="case-subtitle">
+            Intelligent Greenhouse Monitoring,
+            Management and Automation Platform
+        </p>
+
+        <div class="gallery-tags">
+            <span>React</span>
+            <span>TypeScript</span>
+            <span>Python</span>
+            <span>FastAPI</span>
+            <span>PostgreSQL</span>
+            <span>Docker</span>
+        </div>
+
+    </header>
+
+    <div class="case-meta">
+
+        <div>
+            <small>PROJECT TYPE</small>
+            <strong>Academic Software Project</strong>
+        </div>
+
+        <div>
+            <small>COURSE</small>
+            <strong>Design Patterns</strong>
+        </div>
+
+        <div>
+            <small>DOMAIN</small>
+            <strong>Full-Stack Development</strong>
+        </div>
+
+    </div>
+
+    <article class="case-block">
+
+        <h2>01. Project overview</h2>
+
+        <p>
+            Smart Greenhouse is a full-stack software
+            platform designed to monitor and manage
+            greenhouse environments through sensor data,
+            device management and automated control.
+        </p>
+
+        <p>
+            The project applies software design patterns
+            to create a modular, maintainable and
+            extensible system.
+        </p>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>02. The problem</h2>
+
+        <p>
+            Managing greenhouse conditions manually can
+            be time-consuming and inefficient.
+            This platform brings environmental monitoring,
+            device configuration and automation together
+            in a centralized application.
+        </p>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>03. System architecture</h2>
+
+        <div class="architecture-flow">
+
+            <div class="architecture-node">
+                <small>01</small>
+                <strong>Sensor Adapters</strong>
+                <span>Environmental data</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>02</small>
+                <strong>FastAPI</strong>
+                <span>Backend and logic</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>03</small>
+                <strong>PostgreSQL</strong>
+                <span>Data persistence</span>
+            </div>
+
+            <span class="flow-arrow">&rarr;</span>
+
+            <div class="architecture-node">
+                <small>04</small>
+                <strong>React Dashboard</strong>
+                <span>User interface</span>
+            </div>
+
+        </div>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>04. Key features</h2>
+
+        <div class="model-grid">
+
+            <div class="model-card">
+                <h3>Sensor Monitoring</h3>
+                <p>
+                    Simulated soil moisture and light
+                    measurements with configurable
+                    sampling intervals and reading history.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Device Management</h3>
+                <p>
+                    Configuration and management of
+                    sensors, water pumps and grow lights
+                    through device abstractions.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Automation</h3>
+                <p>
+                    Automation rules, threshold-based
+                    alerts and actuator state management.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Interactive Dashboard</h3>
+                <p>
+                    A multi-page interface for monitoring
+                    sensors, devices, locations, zones
+                    and system configuration.
+                </p>
+            </div>
+
+        </div>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>05. Software design patterns</h2>
+
+        <div class="model-grid">
+
+            <div class="model-card">
+                <h3>Factory Method</h3>
+                <p>
+                    Provides a structured approach
+                    to creating different devices.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Abstract Factory</h3>
+                <p>
+                    Creates related families of
+                    simulation and edge devices.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Adapter</h3>
+                <p>
+                    Supports different sensor data
+                    sources through common interfaces.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Observer</h3>
+                <p>
+                    Supports event-driven notifications,
+                    sensor events and threshold alerts.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Facade</h3>
+                <p>
+                    Simplifies access to multiple
+                    system components through
+                    a unified overview.
+                </p>
+            </div>
+
+            <div class="model-card">
+                <h3>Strategy</h3>
+                <p>
+                    Supports flexible automation
+                    behavior through interchangeable
+                    strategies.
+                </p>
+            </div>
+
+        </div>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>06. Development experience</h2>
+
+        <p>
+            I worked on backend development, sensor
+            adapters, database integration, frontend
+            navigation, API integration, testing
+            and troubleshooting.
+        </p>
+
+        <p>
+            The project gave me practical experience
+            in applying software architecture and
+            design patterns to a full-stack application.
+        </p>
+
+    </article>
+
+    <article class="case-block">
+
+        <h2>07. Testing and deployment</h2>
+
+        <p>
+            The application uses Docker Compose to
+            manage the frontend, backend and database
+            services. Automated backend tests and
+            frontend build checks were used during
+            development.
+        </p>
+
+    </article>
+
+    <a href="projects.html" class="back-link">
+        &larr; Explore other projects
+    </a>
+
+</section>
+    </main>
+
+    <footer>
+        Tasneem Roza | Personal Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+
+
+
+
+

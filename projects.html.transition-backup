@@ -1,0 +1,49 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Tasneem Roza</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="inner-page">
+
+    <nav><a class="logo" href="index.html">TR.</a><div class="nav-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="journey.html">My Journey</a><a href="projects.html" class="active" aria-current="page">Projects</a><a href="skills.html">Skills</a><a href="contact.html">Contact</a></div></nav>
+
+    <main class="page-content">
+        <section id="projects">
+            <h2>03. Featured Projects</h2>
+
+            <div class="project-grid">
+                <button class="project-card" data-project="greenhouse">
+                    <h3>Smart Greenhouse</h3>
+                    <p>IoT and smart automation</p>
+                    <span>Explore project +</span>
+                </button>
+
+                <button class="project-card" data-project="floorsense">
+                    <h3>FloorSense AI</h3>
+                    <p>Machine learning and indoor positioning</p>
+                    <span>Explore project +</span>
+                </button>
+
+                <button class="project-card" data-project="counter">
+                    <h3>Smart People Counter</h3>
+                    <p>Occupancy-based lighting system</p>
+                    <span>Explore project +</span>
+                </button>
+            </div>
+
+            <div id="project-details" hidden></div>
+        </section>
+    </main>
+
+    <footer>
+        Tasneem Roza | Personal Portfolio
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
