@@ -474,3 +474,58 @@ document.querySelectorAll(".cosmic-launch").forEach(button => {
 
 });
 
+
+// ===== GLOBAL FLOATING LAUNCH BUTTON =====
+
+(function () {
+
+    function initFloatingLaunch() {
+
+        const launch = document.querySelector(".cosmic-launch");
+
+        if (!launch) return;
+
+        function updateLaunchVisibility() {
+            launch.classList.toggle(
+                "launch-visible",
+                window.scrollY > 180
+            );
+        }
+
+        window.addEventListener(
+            "scroll",
+            updateLaunchVisibility,
+            { passive: true }
+        );
+
+        updateLaunchVisibility();
+
+        launch.addEventListener("click", function (event) {
+
+            event.preventDefault();
+            event.stopImmediatePropagation();
+
+            const reducedMotion = window.matchMedia(
+                "(prefers-reduced-motion: reduce)"
+            ).matches;
+
+            window.scrollTo({
+                top: 0,
+                behavior: reducedMotion ? "auto" : "smooth"
+            });
+
+        }, true);
+
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener(
+            "DOMContentLoaded",
+            initFloatingLaunch
+        );
+    } else {
+        initFloatingLaunch();
+    }
+
+})();
+
