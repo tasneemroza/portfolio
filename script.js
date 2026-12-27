@@ -529,3 +529,73 @@ document.querySelectorAll(".cosmic-launch").forEach(button => {
 
 })();
 
+
+// ===== ASTRONAUT FINAL INTERACTION CONTROLLER =====
+
+(function () {
+
+    function initAstronautInteraction() {
+
+        const astro = document.querySelector(".cosmic-developer");
+
+        if (!astro) return;
+
+        let waveTimer;
+        let greeting = false;
+
+        function startWorking() {
+
+            clearTimeout(waveTimer);
+
+            astro.classList.remove("astro-welcoming");
+            astro.classList.add("astro-working");
+
+            greeting = false;
+        }
+
+        function waveHello() {
+
+            if (greeting) return;
+
+            greeting = true;
+
+            astro.classList.remove("astro-working");
+            astro.classList.remove("astro-welcoming");
+
+            void astro.offsetWidth;
+
+            astro.classList.add("astro-welcoming");
+
+            waveTimer = setTimeout(startWorking, 2800);
+        }
+
+        // Initial working state
+        startWorking();
+
+        // Automatic welcome when homepage opens
+        setTimeout(waveHello, 500);
+
+        // Wave whenever the mouse enters
+        astro.addEventListener("mouseenter", waveHello);
+
+        // Keyboard interaction
+        astro.addEventListener("focus", waveHello);
+
+        // Mobile interaction
+        astro.addEventListener("touchstart", waveHello, {
+            passive: true
+        });
+
+    }
+
+    if (document.readyState === "loading") {
+        document.addEventListener(
+            "DOMContentLoaded",
+            initAstronautInteraction
+        );
+    } else {
+        initAstronautInteraction();
+    }
+
+})();
+
